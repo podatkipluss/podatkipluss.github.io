@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Podatki Pluss Jewelry — elegant, modern and timeless jewelry for everyday style and special occasions." />
+  <title>Podatki Pluss Jewelry</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Podatki Pluss Jewelry home">
+      <span class="brand-mark">PP</span>
+      <span>Podatki Pluss Jewelry</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button class="cart-button" id="cartButton" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">MODERN JEWELRY • TIMELESS STYLE</p>
+        <h1>Jewelry designed to make every moment shine.</h1>
+        <p>Discover refined rings, necklaces, bracelets and earrings with a clean, contemporary identity.</p>
+        <a class="primary-btn" href="#collection">Shop the collection</a>
+      </div>
+      <div class="hero-art" aria-label="Featured jewelry illustration">
+        <img src="assets/images/hero-jewelry.svg" alt="Elegant gold necklace and gemstone jewelry" />
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Brand highlights">
+      <div><strong>Refined Design</strong><span>Elegant pieces with a modern finish</span></div>
+      <div><strong>Curated Collection</strong><span>Styles for daily wear and special occasions</span></div>
+      <div><strong>Simple Shopping</strong><span>Clear product details and pricing</span></div>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="section-heading">
+        <p class="eyebrow">FEATURED COLLECTION</p>
+        <h2>Signature pieces</h2>
+        <p>Explore our selected jewelry styles.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="assets/images/ring.svg" alt="Aurora gold ring with clear gemstone" />
+          <div class="product-info">
+            <span class="product-type">RING</span>
+            <h3>Aurora Ring</h3>
+            <p>Minimal gold-tone band with a bright centerpiece.</p>
+            <div class="product-bottom"><strong>$48.00</strong><button class="add-btn" data-name="Aurora Ring" data-price="48">Add to cart</button></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/images/necklace.svg" alt="Luna pendant necklace" />
+          <div class="product-info">
+            <span class="product-type">NECKLACE</span>
+            <h3>Luna Pendant</h3>
+            <p>Delicate chain with a polished circular pendant.</p>
+            <div class="product-bottom"><strong>$62.00</strong><button class="add-btn" data-name="Luna Pendant" data-price="62">Add to cart</button></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/images/earrings.svg" alt="Celeste drop earrings" />
+          <div class="product-info">
+            <span class="product-type">EARRINGS</span>
+            <h3>Celeste Drops</h3>
+            <p>Elegant drop earrings with a soft gemstone accent.</p>
+            <div class="product-bottom"><strong>$39.00</strong><button class="add-btn" data-name="Celeste Drops" data-price="39">Add to cart</button></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/images/bracelet.svg" alt="Solstice chain bracelet" />
+          <div class="product-info">
+            <span class="product-type">BRACELET</span>
+            <h3>Solstice Bracelet</h3>
+            <p>Fine-link bracelet with a clean polished finish.</p>
+            <div class="product-bottom"><strong>$44.00</strong><button class="add-btn" data-name="Solstice Bracelet" data-price="44">Add to cart</button></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/images/halo-ring.svg" alt="Halo gemstone ring" />
+          <div class="product-info">
+            <span class="product-type">RING</span>
+            <h3>Halo Ring</h3>
+            <p>Statement ring with a luminous halo-style setting.</p>
+            <div class="product-bottom"><strong>$72.00</strong><button class="add-btn" data-name="Halo Ring" data-price="72">Add to cart</button></div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/images/pearl-necklace.svg" alt="Pearl-inspired necklace" />
+          <div class="product-info">
+            <span class="product-type">NECKLACE</span>
+            <h3>Ivory Pearl Necklace</h3>
+            <p>Classic pearl-inspired necklace with a modern silhouette.</p>
+            <div class="product-bottom"><strong>$85.00</strong><button class="add-btn" data-name="Ivory Pearl Necklace" data-price="85">Add to cart</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <p class="eyebrow">ABOUT PODATKI PLUSS</p>
+        <h2>Simple elegance, thoughtfully presented.</h2>
+      </div>
+      <p>Podatki Pluss Jewelry is focused on modern, timeless jewelry for everyday style and special occasions. Our visual identity combines clean lines, refined details and an elevated shopping experience.</p>
+    </section>
+
+    <section class="newsletter" id="contact">
+      <div>
+        <p class="eyebrow">STAY CONNECTED</p>
+        <h2>Discover new pieces and collection updates.</h2>
+      </div>
+      <form id="newsletterForm">
+        <label class="sr-only" for="email">Email address</label>
+        <input id="email" type="email" placeholder="Your email address" required />
+        <button type="submit">Join list</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>Podatki Pluss Jewelry</strong><p>Modern jewelry. Timeless style.</p></div>
+    <div><p>Official website</p><a href="https://podatkipluss.github.io">podatkipluss.github.io</a></div>
+    <div><p>© <span id="year"></span> Podatki Pluss Jewelry</p></div>
+  </footer>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-header"><h2>Your Cart</h2><button id="closeCart" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is empty.</p></div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+    <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+    <p class="cart-note">Demo storefront — checkout is not connected to a payment processor.</p>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
